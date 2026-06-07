@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+runs/
+*.log
+models/*.zip
+videos/*.mp4
+videos/*.gif
+!videos/.gitkeep
